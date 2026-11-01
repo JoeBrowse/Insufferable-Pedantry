@@ -127,16 +127,7 @@ window.IP_DATA.liveNews = [
     "standfirst": "HM Revenue and Customs (HMRC) commissioned IFF to undertake research with claimants and eligible non-claimants of Capital Allowances.",
     "source": "GOV.UK",
     "url": "https://www.gov.uk/government/publications/research-on-capital-allowances"
-  },
-  {
-    "id": "cam:2025-05-01",
-    "date": "2025-05-01",
-    "tag": "HMRC",
-    "headline": "Capital Allowances Manual: 1 page updated",
-    "standfirst": "CA23174AB",
-    "source": "HMRC manual",
-    "url": "https://www.gov.uk/hmrc-internal-manuals/capital-allowances-manual/updates"
   }
 ];
 
-window.IP_DATA.liveNewsUpdated = "2026-09-27";
+window.IP_DATA.liveNewsUpdated = "2026-11-01";
