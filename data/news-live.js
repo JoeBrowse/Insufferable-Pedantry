@@ -3,6 +3,15 @@ window.IP_DATA = window.IP_DATA || {};
 
 window.IP_DATA.liveNews = [
   {
+    "id": "caselaw:https://caselaw.nationalarchives.gov.uk/ukut/tcc/2026/417",
+    "date": "2026-10-28",
+    "tag": "Case law",
+    "headline": "The Commissioners for HMRC v The Mersey Docks and Harbour Company Limited",
+    "standfirst": "Upper Tribunal (Tax and Chancery Chamber) · [2026] UKUT 417 (TCC)",
+    "source": "Find Case Law",
+    "url": "https://caselaw.nationalarchives.gov.uk/ukut/tcc/2026/417"
+  },
+  {
     "id": "caselaw:https://caselaw.nationalarchives.gov.uk/ukut/tcc/2026/305",
     "date": "2026-08-07",
     "tag": "Case law",
@@ -130,4 +139,4 @@ window.IP_DATA.liveNews = [
   }
 ];
 
-window.IP_DATA.liveNewsUpdated = "2026-11-01";
+window.IP_DATA.liveNewsUpdated = "2026-11-04";
