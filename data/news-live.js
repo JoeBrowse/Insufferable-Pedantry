@@ -118,25 +118,7 @@ window.IP_DATA.liveNews = [
     "standfirst": "HM Revenue and Customs commissioned IFF to conduct mixed methods analysis (including econometric analysis) of the Annual Investment Allowance tax relief in 2022",
     "source": "GOV.UK",
     "url": "https://www.gov.uk/government/publications/evaluation-of-the-annual-investment-allowance"
-  },
-  {
-    "id": "govuk:/government/publications/oil-and-gas-first-year-capital-allowances-for-plant-and-machinery",
-    "date": "2025-05-27",
-    "tag": "HMRC",
-    "headline": "Oil and Gas First Year Capital Allowances for plant and machinery",
-    "standfirst": "HM Revenue and Customs (HMRC) commissioned Ipsos to conduct a qualitative evaluation of the Oil and Gas First Year Capital Allowances for plant and machinery.",
-    "source": "GOV.UK",
-    "url": "https://www.gov.uk/government/publications/oil-and-gas-first-year-capital-allowances-for-plant-and-machinery"
-  },
-  {
-    "id": "govuk:/government/publications/research-on-capital-allowances",
-    "date": "2025-05-27",
-    "tag": "HMRC",
-    "headline": "Research on Capital Allowances",
-    "standfirst": "HM Revenue and Customs (HMRC) commissioned IFF to undertake research with claimants and eligible non-claimants of Capital Allowances.",
-    "source": "GOV.UK",
-    "url": "https://www.gov.uk/government/publications/research-on-capital-allowances"
   }
 ];
 
-window.IP_DATA.liveNewsUpdated = "2026-11-04";
+window.IP_DATA.liveNewsUpdated = "2026-11-27";
