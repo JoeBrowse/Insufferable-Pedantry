@@ -100,25 +100,7 @@ window.IP_DATA.liveNews = [
     "standfirst": "Definition of capital allowances, how allowances are made and how to claim",
     "source": "GOV.UK",
     "url": "https://www.gov.uk/hmrc-internal-manuals/capital-allowances-manual"
-  },
-  {
-    "id": "govuk:/government/publications/annual-investment-allowance-efficacy-review",
-    "date": "2025-05-28",
-    "tag": "HMRC",
-    "headline": "Annual Investment Allowance Efficacy Review",
-    "standfirst": "HM Revenue and Customs commissioned IFF to conduct a qualitative evaluation of the Annual Investment Allowance tax relief, sometimes known as AIA in 2018.",
-    "source": "GOV.UK",
-    "url": "https://www.gov.uk/government/publications/annual-investment-allowance-efficacy-review"
-  },
-  {
-    "id": "govuk:/government/publications/evaluation-of-the-annual-investment-allowance",
-    "date": "2025-05-28",
-    "tag": "HMRC",
-    "headline": "Evaluation of the Annual Investment Allowance",
-    "standfirst": "HM Revenue and Customs commissioned IFF to conduct mixed methods analysis (including econometric analysis) of the Annual Investment Allowance tax relief in 2022",
-    "source": "GOV.UK",
-    "url": "https://www.gov.uk/government/publications/evaluation-of-the-annual-investment-allowance"
   }
 ];
 
-window.IP_DATA.liveNewsUpdated = "2026-11-27";
+window.IP_DATA.liveNewsUpdated = "2026-11-28";
